@@ -38,7 +38,7 @@ An interactive project for understanding and simulating digital logic gates.
 ## Connect With Me
 
 - GitHub: https://github.com/shivam12314
-- LinkedIn: ADD_YOUR_LINKEDIN_PROFILE_URL
+- LinkedIn: https://www.linkedin.com/in/shivam-undefined-a318a1438/
 
 ## Learning Goals
 
